@@ -17,6 +17,7 @@ Lo más impresionante de este lenguaje es la manera de poder agregar imágenes y
 
 Dejo como ejemplo una imagén de como quedó la wiki en esta práctica.
 
-file:///home/galia/Pictures/Screenshots/Screenshot%20from%202023-11-30%2021-06-42.png
+![Screenshot from 2023-11-30 21-06-42](https://github.com/galia-urjc/Mecatronica-2023-2024/assets/146946351/1aeca920-1f7a-44dc-9705-a65682fdf529)
+
 
 ## PRÁCTICAS TRABAJO EN EQUIPO
