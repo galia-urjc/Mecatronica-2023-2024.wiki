@@ -17,4 +17,6 @@ Lo más impresionante de este lenguaje es la manera de poder agregar imágenes y
 
 Dejo como ejemplo una imagén de como quedó la wiki en esta práctica.
 
+file:///home/galia/Pictures/Screenshots/Screenshot%20from%202023-11-30%2021-06-42.png
+
 ## PRÁCTICAS TRABAJO EN EQUIPO
