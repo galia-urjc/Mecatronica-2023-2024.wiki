@@ -46,5 +46,16 @@ En esta práctica se generaron notas musicales, para esto se tuvo que aplicar la
 Me gustó ya que se logró realizar la práctica con éxito y reafirmar los conocimientos previos que se tenían acerca de este tema.
 
 ### Práctica 8 -> L8: Control digital de motores
+Acerca de esta práctica se realizó la generación de señal PWM en servo motores, así también se dió una teoría sobre lo mismo. Esta práctica no la desarrollé ya que esos conocimeintos ya los tenía y solo para reafirmarlos, se pusieron en práctica en el proyecto final. Se deja la liga del proyecto a continuación:
+[Diseño Software - Juguetrockbot](https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-5:-Software-Design#desglose)
+
 
 ## PRÁCTICAS TRABAJO EN EQUIPO
+
+Este proyecto se desarrolló a lo largo de varios meses, y aunque mi equipo y yo nos unimos tarde a la materia de mecatrónica, consideramos que el tiempo podría haber sido un factor crucial para alcanzar nuestro objetivo. Sin embargo, creemos que hicimos todo lo posible para sacar el proyecto adelante, y finalmente lo logramos.
+
+La primera etapa del proyecto consistió en una lluvia de ideas para determinar qué íbamos a elaborar. Una vez que tuvimos la idea en mente, iniciamos la fase de ejecución. Esta etapa implicó varios pasos, los cuales se detallan en la wiki del proyecto. A pesar de que cada miembro del equipo tuvo un papel principal asignado, todos colaboramos en todas las áreas con el objetivo de obtener aprendizaje integral y aplicar lo aprendido en prácticas anteriores.
+
+Mi contribución principal se dio durante la fase inicial de la lluvia de ideas, donde trabajé en la conceptualización del proyecto. Posteriormente, asumí la responsabilidad de la programación en lenguaje ladder para el contenedor del proyecto. También participé activamente en la construcción del bote y proporcioné apoyo en la creación de algunas piezas del diseño en CAD.
+
+En resumen, fue un trabajo en equipo excepcional que nos permitió alcanzar nuestro objetivo. La colaboración de los tres integrantes fue fundamental para el éxito del proyecto, tal como se demostró durante la exposición.
